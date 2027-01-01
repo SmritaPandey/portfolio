@@ -1,0 +1,391 @@
+{
+  "_note": "Everything on the home page and the resume page. A line with \"draft\": true is new wording that Smrita has not checked yet. Add ?drafts to the address of a page to see those lines marked.",
+  "name": "Smrita Pandey",
+  "email": "smrita.official@gmail.com",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/smrita-pandey-9439a2235/",
+    "github": "https://github.com/SmritaPandey",
+    "neurq": "https://neurqai.com"
+  },
+  "intro": {
+    "text": "I’m a founder and an engineer. I run NeurQ AI Labs, where we build security, compliance and asset management software. I’m also finishing a master’s at Brown in innovation management and entrepreneurship.",
+    "say": "You say it Sm-ri-ta.",
+    "quote": "The best portfolio isn’t a collection of assignments. It’s a collection of curiosities.",
+    "quoteFrom": "why-i-build-things-nobody-asked-for",
+    "invite": "These are ten of mine. Pick one up.",
+    "draft": true
+  },
+  "objects": [
+    {
+      "id": "forms",
+      "wide": true,
+      "tag": "50,000 records, read",
+      "title": "50,000 handwritten records",
+      "alt": "A tall, untidy stack of paper forms, a magnifying glass over one of them, and a neat stack of three database drums",
+      "text": [
+        "Shri Ram College of Commerce in Delhi had more than 50,000 student records on paper.",
+        "I built the system that reads them, handwriting and all. Several readers work on each page, and every field is checked before it’s saved."
+      ],
+      "facts": [
+        [
+          "Time",
+          "18 months of typing became 3"
+        ],
+        [
+          "Accuracy",
+          "More than 95% of fields read correctly"
+        ],
+        [
+          "Built with",
+          "CRAFT, TrOCR, Tesseract, Google Vision, Azure AI, FastAPI"
+        ]
+      ],
+      "draft": true
+    },
+    {
+      "id": "qs-grc",
+      "tag": "QS-GRC",
+      "gloss": "risk and audits",
+      "title": "QS-GRC",
+      "alt": "A glossy pink and gold shield with a white tick, on a small round stand",
+      "text": [
+        "Before an audit, teams spend weeks collecting proof by hand. QS-GRC does the collecting and the checking for them.",
+        "It’s NeurQ’s governance, risk and compliance platform, and it has been piloted with healthcare and public-sector partners."
+      ],
+      "facts": [
+        [
+          "Status",
+          "Launching in 2027"
+        ],
+        [
+          "Built with",
+          "Python, FastAPI, PostgreSQL, React, Docker"
+        ]
+      ],
+      "link": [
+        "Visit qsgrc.com",
+        "https://qsgrc.com"
+      ],
+      "draft": true
+    },
+    {
+      "id": "qs-assets",
+      "tag": "QS Assets",
+      "gloss": "asset tracking",
+      "title": "QS Assets",
+      "alt": "An open laptop whose screen is a grid of little computers, with a barcode tag tied to it",
+      "text": [
+        "Companies lose track of what they own. QS Assets keeps one list of all of it, from laptops and servers to printers and vehicles."
+      ],
+      "facts": [
+        [
+          "Status",
+          "Launching in 2027"
+        ],
+        [
+          "Made by",
+          "NeurQ AI Labs"
+        ]
+      ],
+      "link": [
+        "Visit qsasset.com",
+        "https://www.qsasset.com"
+      ],
+      "draft": true
+    },
+    {
+      "id": "qs-vc",
+      "tag": "QS-VC Meet",
+      "gloss": "video calls",
+      "title": "QS-VC Meet",
+      "alt": "A round white webcam with a blue ring around its lens, and a pink speech bubble",
+      "text": [
+        "NeurQ’s own video meeting app, launching alongside QS Assets and QS-GRC."
+      ],
+      "facts": [
+        [
+          "Status",
+          "Launching in 2027"
+        ],
+        [
+          "Made by",
+          "NeurQ AI Labs"
+        ]
+      ],
+      "link": [
+        "Visit qsvcmeet.com",
+        "https://qsvcmeet.com"
+      ],
+      "draft": true
+    },
+    {
+      "id": "arth-pay",
+      "tag": "Arth Pay",
+      "gloss": "QR payments",
+      "title": "Arth Pay",
+      "alt": "A shop counter stand with a QR code that says Scan and pay, next to a small pile of coins",
+      "text": [
+        "A merchant puts up one QR code and can take UPI payments from anyone.",
+        "We built it at NBATech, the software studio I started in 2024."
+      ],
+      "facts": [
+        [
+          "Installs",
+          "15,000+"
+        ],
+        [
+          "Connected",
+          "7,479 farm credit societies (PACS)"
+        ]
+      ],
+      "draft": true
+    },
+    {
+      "id": "mosip",
+      "tag": "MOSIP",
+      "gloss": "digital ID",
+      "title": "Digital ID, in the open",
+      "alt": "A digital ID card hanging from a pink lanyard",
+      "text": [
+        "In 2025 I interned as a developer at MOSIP, the open-source identity platform used in more than 30 countries.",
+        "I built sign-in flows and the parts of the wallet that let people receive and keep their credentials."
+      ],
+      "facts": [
+        [
+          "Built with",
+          "Java, React"
+        ]
+      ],
+      "link": [
+        "Visit mosip.io",
+        "https://mosip.io"
+      ],
+      "draft": true
+    },
+    {
+      "id": "proofrun",
+      "tag": "ProofRun",
+      "gloss": "proof of skill",
+      "title": "ProofRun",
+      "alt": "A phone showing a circuit with the fault found, next to a screwdriver and a gear",
+      "text": [
+        "How do you prove you can do a job nobody has given you yet?",
+        "My venture project at Brown lets early-career technical workers practice on a phone with an AI coach, and build a record of skill that employers can trust."
+      ],
+      "facts": [
+        [
+          "Status",
+          "In progress since 2026"
+        ]
+      ],
+      "draft": true
+    },
+    {
+      "id": "drawings-shelf",
+      "wide": true,
+      "tag": "Drawings",
+      "gloss": "in Procreate and on paper",
+      "title": "I draw, too",
+      "alt": "A tablet showing a drawing of a skater in mid-air, with a real skateboard flying out beside it",
+      "text": [
+        "I draw in Procreate, on paper and in Figma. The colors of this site come from this skater."
+      ],
+      "facts": [],
+      "link": [
+        "See the drawings",
+        "#drawings"
+      ],
+      "draft": true
+    },
+    {
+      "id": "novel",
+      "tag": "Faraway Memories",
+      "gloss": "a novel",
+      "title": "Faraway Memories",
+      "alt": "A dark blue book called Faraway Memories beside a dandelion losing its seeds",
+      "text": [
+        "A girl wakes up in complete darkness with no idea who she is. Then the screens light up.",
+        "It’s the novel I’m writing. The first two chapters are here."
+      ],
+      "facts": [],
+      "link": [
+        "Read the first two chapters",
+        "/blog/faraway-memories"
+      ],
+      "draft": true
+    },
+    {
+      "id": "manga",
+      "tag": "15 years of anime",
+      "title": "15 years of anime",
+      "alt": "A row of colorful comic volumes, one leaning, with a gold four-pointed star",
+      "text": [
+        "My anime, manga and webtoon list is past 2,200 titles. Some of them taught me more about communication than any business book."
+      ],
+      "facts": [],
+      "link": [
+        "Read what they taught me",
+        "/blog/what-anime-taught-me-about-resilience"
+      ],
+      "draft": true
+    }
+  ],
+  "path": {
+    "title": "How I got here",
+    "quote": "My journey started with curiosity — debugging my first JavaScript at 14, then diving deep into cybersecurity and AI during high school.",
+    "steps": [
+      {
+        "year": "2021",
+        "what": "Arizona State University",
+        "text": "Four years of computer science in Tempe. I finished my bachelor’s in December 2024."
+      },
+      {
+        "year": "2023",
+        "what": "BDO India",
+        "text": "Cybersecurity intern. I ran vulnerability assessments and penetration tests, then explained what we found to the people who had to fix it."
+      },
+      {
+        "year": "2024",
+        "what": "NBATech",
+        "text": "Started a software studio working across the US and India. Payments, revenue collection and a marketplace for farmers."
+      },
+      {
+        "year": "2025",
+        "what": "NeurQ AI Labs",
+        "text": "Started the company I run today. I lead a team of six, and we’ve taken ten products from first conversation to deployment."
+      },
+      {
+        "year": "2026",
+        "what": "Brown University",
+        "text": "Master’s in Innovation Management and Entrepreneurship, in the PRIME program. I graduate in May 2027."
+      }
+    ],
+    "draft": true
+  },
+  "writing": {
+    "title": "Things I think about",
+    "slugs": [
+      "faraway-memories",
+      "if-the-internet-was-a-story",
+      "your-brain-is-not-designed-for-your-life",
+      "learning-to-slow-down-my-thinking",
+      "why-i-build-things-nobody-asked-for",
+      "the-gap-between-learning-and-doing",
+      "what-anime-taught-me-about-resilience",
+      "designing-for-the-distracted-mind"
+    ],
+    "unlisted": [
+      "building-ai-systems-at-scale",
+      "the-art-of-product-thinking",
+      "from-code-to-ceo"
+    ]
+  },
+  "drawings": [
+    {
+      "title": "Urban Flow",
+      "text": "Motion & freedom in urban landscapes.",
+      "image": "art-skater",
+      "alt": "Drawing of a skater with spiky dark blue hair, in a pink shirt and teal shorts, in mid-air above a skateboard"
+    },
+    {
+      "title": "Mirror",
+      "text": "Self-reflection in minimalist form.",
+      "image": "art-selfportrait",
+      "alt": "Self-portrait drawing: a woman with long dark hair in a pale blue dress, taking a mirror photo with her phone"
+    }
+  ],
+  "contact": {
+    "title": "Write to me",
+    "text": "About a project, a product, a drawing or a good manga.",
+    "draft": true
+  },
+  "resume": {
+    "headline": "Technical founder and AI product leader",
+    "place": "Providence, Rhode Island",
+    "education": [
+      {
+        "what": "Brown University, School of Engineering",
+        "when": "Expected May 2027",
+        "text": "Sc.M., Innovation Management and Entrepreneurship (PRIME)"
+      },
+      {
+        "what": "Arizona State University, Ira A. Fulton Schools of Engineering",
+        "when": "2021 to 2024",
+        "text": "B.S., Computer Science"
+      }
+    ],
+    "experience": [
+      {
+        "what": "NeurQ AI Labs",
+        "role": "CEO",
+        "when": "September 2025 to now",
+        "points": [
+          "Lead a six-person cross-functional team, and took 10 AI-enabled enterprise products from problem discovery through deployment in cybersecurity, governance, risk, compliance and asset management.",
+          "Built automated audit workflows in QS-GRC and piloted them with healthcare and public-sector partners.",
+          "Built a document system for Shri Ram College of Commerce that digitized more than 50,000 student records with over 95% field accuracy, and cut processing from 18 months to 3.",
+          "Designed, built and deployed a web application and content portal for Enkay Enviro, with role-based access for non-technical staff.",
+          "Co-hosted a Delhi forum with more than 15 hospital CISOs and CIOs on readiness for India’s DPDP data protection law."
+        ]
+      },
+      {
+        "what": "NBATech",
+        "role": "Founder and Director",
+        "when": "2024 to now",
+        "points": [
+          "Delivered Arth Pay, a QR-based UPI merchant payments app with more than 15,000 installs and 7,479 PACS integrated.",
+          "Delivered ORMS, a revenue collection app that connects payment gateways for field collectors in Uttar Pradesh."
+        ]
+      },
+      {
+        "what": "MOSIP (Modular Open Source Identity Platform)",
+        "role": "Software Developer Intern",
+        "when": "2025",
+        "points": [
+          "Built authentication flows and wallet and credential features in Java and React for an open-source digital identity platform used in more than 30 countries."
+        ]
+      },
+      {
+        "what": "BDO India",
+        "role": "Cybersecurity Intern, Risk and Advisory",
+        "when": "2023",
+        "points": [
+          "Ran vulnerability assessments and penetration tests, and turned technical findings into risk reports for client stakeholders."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "what": "ProofRun",
+        "when": "2026 to now",
+        "text": "A phone-first platform, in development at Brown, where early-career technical workers practice with an AI coach and build a proof-of-skill record that employers can trust."
+      },
+      {
+        "what": "Data center energy analysis (Intel project)",
+        "when": "2024",
+        "text": "Analyzed more than 1 TB of telemetry in Python, SQL and Tableau, and identified changes with a projected 15% cost reduction for targeted sites."
+      }
+    ],
+    "skills": [
+      [
+        "Languages",
+        "Python, Java, TypeScript, JavaScript, SQL, C++, C#, Bash"
+      ],
+      [
+        "Software",
+        "React, Next.js, React Native, FastAPI, Node.js, ASP.NET, PostgreSQL, MongoDB, Docker, CI/CD"
+      ],
+      [
+        "AI",
+        "LLM workflows, retrieval-augmented generation, computer vision, OCR, PyTorch, TensorFlow, scikit-learn"
+      ],
+      [
+        "Cloud",
+        "Azure AI Services, Firebase, Supabase, GitHub Actions, Vercel, Railway"
+      ],
+      [
+        "I speak",
+        "English (fluent), Hindi (native), Japanese (beginner)"
+      ]
+    ]
+  }
+}

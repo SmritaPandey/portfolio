@@ -1,0 +1,4 @@
+// Shows dist/ at http://localhost:5173 the way the live site serves it.
+import { createServer } from 'node:http'; import { readFileSync, existsSync, statSync } from 'node:fs'; import { extname, normalize } from 'node:path';
+const T = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.woff2': 'font/woff2', '.xml': 'text/xml', '.txt': 'text/plain' };
+createServer((q, r) => { const p = normalize(decodeURIComponent(q.url.split('?')[0])); let f = `dist${p === '/' ? '/index.html' : p}`; if (!existsSync(f) || statSync(f).isDirectory()) f = `dist${p}.html`; const ok = existsSync(f); if (!ok) f = 'dist/404.html'; r.writeHead(ok ? 200 : 404, { 'content-type': T[extname(f)] || 'application/octet-stream' }); r.end(readFileSync(f)); }).listen(5173, () => console.log('http://localhost:5173'));
