@@ -1,73 +1,33 @@
-# React + TypeScript + Vite
+# smrita.me
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Smrita Pandey's personal site: ten objects on a shelf, each one something Smrita has built, drawn or written.
 
-Currently, two official plugins are available:
+It is plain HTML, CSS and a little JavaScript. There is nothing to install.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Change the words
 
-## React Compiler
+| What | Where |
+| --- | --- |
+| Home page, objects, path, resume | `src/content/data/site.json` |
+| Essays and the novel | `src/content/data/blog.json` |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+In `site.json`, `"draft": true` marks wording Smrita has not checked. Add `?drafts` to a page's address to see those lines highlighted, and delete the flag once a line is right.
 
-## Expanding the ESLint configuration
+## See it
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run build     # writes dist/
+npm run preview   # http://localhost:5173
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Vercel builds every branch. Merging into `main` puts it live.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## The cabinet
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Each object is a small 3D scene in `art/cabinet/scene.py` (Blender's Python module, `bpy`). It is rendered once from the front and nine times from side to side, and `pack.mjs` turns those pictures into the files in `site/assets/niches`. The browser shows the view that matches the pointer, so no 3D code runs on the page. The colors come from Smrita's drawing `art/art-skater.jpg`.
+
+Fonts: Dela Gothic One and Zen Kaku Gothic New, both under the SIL Open Font License.
+
+## The old site
+
+The version from March 2026 is commit `70bde44`. To look at it again: `git checkout 70bde44`. In Vercel, the deployment from March 20, 2026 can be put back with Instant Rollback.

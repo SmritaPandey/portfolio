@@ -1,11 +1,18 @@
 {
-    "buildCommand": "npm run build",
-    "outputDirectory": "dist",
-    "framework": null,
-    "rewrites": [
-        {
-            "source": "/((?!assets/).*)",
-            "destination": "/index.html"
-        }
-    ]
+  "framework": null,
+  "installCommand": "echo nothing to install",
+  "buildCommand": "node build.mjs",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/projects", "destination": "/", "permanent": false },
+    { "source": "/gallery", "destination": "/#drawings", "permanent": false },
+    { "source": "/resume.pdf", "destination": "/resume", "permanent": false },
+    { "source": "/Smrita_Pandey_Resume.pdf", "destination": "/resume", "permanent": false }
+  ],
+  "headers": [
+    { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }] },
+    { "source": "/(.*)", "headers": [{ "key": "X-Content-Type-Options", "value": "nosniff" }, { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }] }
+  ]
 }

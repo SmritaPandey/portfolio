@@ -1,0 +1,206 @@
+@font-face{font-family:"Dela Gothic One";src:url(/assets/fonts/dela.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Zen Kaku Gothic New";src:url(/assets/fonts/zen-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Zen Kaku Gothic New";src:url(/assets/fonts/zen-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Zen Kaku Gothic New";src:url(/assets/fonts/zen-700.woff2) format("woff2");font-weight:700;font-display:swap}
+
+/* Every color is picked from the skater drawing. */
+:root{
+  --sky:#64badd; --navy:#0c0c44; --rose:#f2b3bc; --mint:#a5ddd3; --sun:#fbc658; --white:#fff;
+  --edge:clamp(18px,3.2vw,52px);
+  --poster:"Dela Gothic One","Arial Black",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--sky);color:var(--navy);font:500 17px/1.55 "Zen Kaku Gothic New",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure,blockquote,ul,ol,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:.08em}
+h1,h2{font:400 1rem/1.04 var(--poster);letter-spacing:-.012em;text-wrap:balance}
+p{text-wrap:pretty}
+:focus-visible{outline:3px solid var(--navy);outline-offset:4px;border-radius:6px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;z-index:30;background:var(--white);padding:10px 16px}
+.mark{fill:currentColor;display:block;overflow:visible}
+
+.top{display:flex;align-items:center;justify-content:space-between;padding:0 var(--edge);height:72px}
+.home{display:block;padding:10px 0}
+.home .mark{width:52px}
+.top nav{display:flex;gap:clamp(14px,2.2vw,34px)}
+.top nav a{text-decoration:none;font-weight:700;padding:10px 0}
+.top nav a:hover,.top nav [aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.4em}
+
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:0;border-radius:12px;background:var(--navy);color:var(--white);font:700 1rem/1 "Zen Kaku Gothic New",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#25257c}
+.btn.quiet{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+.btn.quiet:hover{background:var(--navy);color:var(--white)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+
+/* ---------- the cabinet ---------- */
+.cabinet{
+  --c:min(calc((70vw - var(--edge)) / 4.24), calc((100svh - 72px - 128px) / 3));
+  display:grid;grid-template-columns:minmax(300px,1fr) auto;gap:clamp(28px,4vw,72px);
+  padding:0 var(--edge) 36px;min-height:calc(100svh - 72px)}
+.shelf{display:grid;grid-template-columns:repeat(4,var(--c));column-gap:calc(var(--c)*.08);row-gap:6px;align-content:start}
+.wide{grid-column:span 2}
+.niche{display:block;text-decoration:none}
+.hole{display:block;position:relative;height:var(--c);border-radius:calc(var(--c)*.1);overflow:hidden;box-shadow:0 1.5px 0 rgba(255,255,255,.55),0 -1px 0 rgba(12,12,68,.16);background:#4d9dbf}
+.hole img,.hole canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hole canvas{opacity:0;transition:opacity .3s}
+.hole canvas.on{opacity:1}
+.tag{display:block;font-size:15px;line-height:1.3;padding:7px 0 6px;white-space:nowrap}
+.tag b{font-weight:700;margin-right:.3em}
+.niche:hover .tag b{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.3em}
+.niche:focus-visible{outline:0}
+.niche:focus-visible .hole{outline:4px solid var(--navy);outline-offset:3px}
+.niche[aria-current=true] .hole{outline:4px solid var(--white);outline-offset:3px}
+
+.panel{max-width:470px;padding-top:clamp(6px,2.5vh,34px);align-self:start}
+.intro h1{font-size:clamp(3rem,5.1vw,5.6rem);line-height:.96;margin-left:-.04em}
+.lead{margin-top:clamp(14px,2.6vh,26px);font-size:clamp(1.06rem,1.3vw,1.25rem);line-height:1.5}
+.say{margin-top:10px}
+.creed{margin-top:clamp(16px,3vh,32px);padding-left:18px;border-left:6px solid var(--rose)}
+.creed blockquote{font-size:clamp(1.06rem,1.25vw,1.2rem);font-weight:700;line-height:1.4}
+.creed figcaption{font-size:15px;margin-top:4px}
+.invite{margin-top:clamp(14px,2.4vh,24px)}
+.js .stories .story{display:none}
+.js .stories .story.open{display:block}
+.js .holding .intro{display:none}
+.story:focus{outline:0}
+.story h2{font-size:clamp(2.1rem,3.3vw,3.5rem)}
+.story p{margin-top:16px;font-size:clamp(1.06rem,1.3vw,1.22rem)}
+.story dl{margin-top:22px;border-top:2px solid var(--navy)}
+.story dl div{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:10px 0;border-bottom:2px solid var(--navy)}
+dt{font-weight:400}
+dd{font-weight:700}
+html:not(.js) .story{margin-top:48px}
+html:not(.js) [data-back]{display:none}
+@media (prefers-reduced-motion:no-preference){
+  .story.open{animation:lift .32s cubic-bezier(.2,.8,.2,1)}
+  @keyframes lift{from{opacity:0;transform:translateY(14px)}}
+}
+
+/* ---------- path ---------- */
+.path{background:var(--white);padding:clamp(64px,9vw,128px) var(--edge);display:grid;grid-template-columns:minmax(280px,5fr) 7fr;gap:clamp(36px,6vw,110px)}
+.path h2,.writing h1,.writing h2{font-size:clamp(2.3rem,4.6vw,4.5rem)}
+.path-head{align-self:start;position:sticky;top:40px}
+.path-head blockquote{margin-top:24px;font-size:1.2rem;max-width:34ch}
+.path li{display:grid;grid-template-columns:clamp(88px,11vw,172px) 1fr;gap:clamp(14px,2vw,32px);padding:0 0 clamp(30px,3.6vw,52px)}
+.path li:last-child{padding-bottom:0}
+.year{font:400 clamp(1.7rem,3.1vw,3rem)/1 var(--poster);color:#2277a0}
+.path h3{font-size:1.35rem;line-height:1.25}
+.path li p{margin-top:6px;max-width:56ch}
+
+/* ---------- writing ---------- */
+.writing{background:var(--rose);padding:clamp(64px,9vw,120px) var(--edge)}
+.writing ul{margin-top:clamp(26px,4vw,52px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));column-gap:clamp(36px,6vw,100px)}
+.writing li a{display:block;padding:20px 0;text-decoration:none;border-top:2px solid var(--navy);height:100%}
+.writing .t{display:block;font-weight:700;font-size:1.3rem;line-height:1.3;text-wrap:balance}
+.writing li a:hover .t{text-decoration:underline;text-decoration-thickness:3px}
+.writing .x{display:block;margin-top:6px;max-width:58ch}
+.writing time{display:block;margin-top:6px;font-weight:400}
+
+/* ---------- drawings bleed into their own backgrounds ---------- */
+.drawings{display:grid;grid-template-columns:1fr 1fr}
+.drawings figure{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;padding:clamp(32px,5vw,72px) var(--edge) 0}
+.drawings .art-skater{background:#64badd}
+.drawings .art-selfportrait{background:#fff}
+.drawings figcaption{order:-1}
+.drawings img{height:min(76vh,46vw);width:auto;align-self:end}
+.drawings strong{display:block;font:400 clamp(1.5rem,2.4vw,2.3rem)/1.15 var(--poster)}
+
+/* ---------- contact ---------- */
+.contact{background:var(--navy);color:var(--white);padding:clamp(64px,9vw,128px) var(--edge);display:flex;justify-content:space-between;align-items:flex-end;gap:40px;overflow:hidden}
+.contact h2{font-size:clamp(2.6rem,6vw,5.6rem)}
+.contact p{margin-top:14px;font-size:1.2rem}
+.mail{display:inline-block;margin-top:26px;font-weight:700;font-size:clamp(1.2rem,2.6vw,2rem);color:var(--sun)}
+.contact ul{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:30px}
+.contact li a{display:inline-block;padding:8px 0}
+.contact>.mark{width:clamp(130px,22vw,330px);flex:none;color:var(--sky)}
+.contact :focus-visible{outline-color:var(--sun)}
+
+/* ---------- inside pages ---------- */
+.plain{background:var(--white)}
+.plain.rose,.plain.rose .writing{background:var(--rose)}
+.plain .writing{padding-top:clamp(28px,5vw,64px)}
+.post{max-width:calc(68ch + 2*var(--edge));margin:0 auto;padding:clamp(28px,6vw,80px) var(--edge) clamp(64px,9vw,120px)}
+.post h1{font-size:clamp(1.8rem,5vw,3.7rem);line-height:1.08}
+.post header p{margin-top:18px}
+.prose{margin-top:44px;font-size:1.16rem;line-height:1.72}
+.prose>*+*{margin-top:1.1em}
+.prose h2{font-size:1.75rem;line-height:1.2;margin-top:2.1em}
+.prose h3,.prose h4{font-size:1.25rem;line-height:1.3;margin-top:1.8em}
+.prose ul,.prose ol{padding-left:1.3em}
+.prose ul{list-style:disc}.prose ol{list-style:decimal}
+.prose li+li{margin-top:.35em}
+.prose blockquote{border-left:6px solid var(--rose);padding-left:20px;font-weight:700}
+.prose hr{border:0;width:28px;height:28px;margin:2.4em auto;background:var(--sky);clip-path:path("M14 0A14 14 0 0 0 28 14 14 14 0 0 0 14 28 14 14 0 0 0 0 14 14 14 0 0 0 14 0")}
+.prose pre{background:var(--navy);color:#fff;padding:20px;border-radius:12px;overflow:auto;font-size:.9rem;line-height:1.5}
+.prose figure{margin:2.2em 0}
+.prose figure img{border-radius:16px;width:min(100%,520px)}
+.prose figcaption{margin-top:8px;font-size:1rem}
+.next{margin-top:64px;padding-top:22px;border-top:2px solid var(--navy);font-size:1.15rem;font-weight:700}
+.lost main{padding:clamp(40px,10vw,140px) var(--edge)}
+.lost h1{font-size:clamp(2.4rem,7vw,5.5rem)}
+.lost p{margin:18px 0 26px;font-size:1.2rem}
+
+.resume{max-width:1060px;margin:0 auto;padding:clamp(28px,5vw,64px) var(--edge) clamp(64px,8vw,110px)}
+.resume>header{display:grid;grid-template-columns:1fr auto;gap:4px 32px;align-items:start}
+.resume h1{font-size:clamp(2.4rem,5.4vw,4.4rem);grid-column:1/-1}
+.resume header p{font-size:1.25rem}
+.resume .ways{grid-column:1;margin-top:10px;font-size:1.06rem}
+.resume header .btn{grid-column:2;grid-row:2}
+.resume section{display:grid;grid-template-columns:200px 1fr;gap:20px 32px;border-top:2px solid var(--navy);margin-top:36px;padding-top:24px}
+.resume h2{font-size:1.45rem}
+.job+.job{margin-top:26px}
+.job h3{font-size:1.2rem;line-height:1.3}
+.job ul{list-style:disc;padding-left:1.15em;margin-top:8px}
+.job li+li{margin-top:5px}
+.resume dl div{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:4px 0}
+.resume dd{font-weight:500}
+
+/* ?drafts shows the lines Smrita still has to check */
+.drafts [data-draft]{background:#fff3a8;color:var(--navy);box-shadow:0 0 0 5px #fff3a8}
+
+@media (max-width:1100px){
+  body{font-size:16.5px}
+  .top{height:64px}
+  .home .mark{width:44px}
+  .top nav a{font-size:15.5px}
+  .cabinet{--c:calc((100vw - 2*var(--edge)) / 4.24);display:block;min-height:0;padding-bottom:28px}
+  .shelf{margin-top:30px}
+  .panel{max-width:640px;padding-top:10px}
+  .intro h1{font-size:clamp(3.2rem,16.5vw,6rem)}
+  .js .holding .intro{display:block}
+  .js .stories{position:fixed;inset:auto 0 0;z-index:20;max-height:82svh;overflow:auto;background:var(--white);border-radius:24px 24px 0 0;padding:28px var(--edge) calc(24px + env(safe-area-inset-bottom));box-shadow:0 0 0 100vmax rgba(12,12,68,.5);visibility:hidden}
+  .js .holding .stories{visibility:visible}
+  .contact{display:block}
+  .contact>.mark{margin-top:56px}
+  .resume section{grid-template-columns:1fr}
+  .resume>header{grid-template-columns:1fr}
+  .resume header .btn{grid-column:1;grid-row:auto;justify-self:start;margin-top:14px}
+}
+@media (max-width:700px){
+  .cabinet{--c:calc((100vw - 2*var(--edge)) / 2.08)}
+  .shelf{grid-template-columns:repeat(2,var(--c))}
+  .tag{white-space:normal;padding-bottom:12px}
+  .tag b{display:block}
+  .path{grid-template-columns:1fr}
+  .path-head{position:static}
+  .drawings{grid-template-columns:1fr}
+  .drawings img{height:auto;width:52vw}
+}
+@media (max-width:400px){.top nav{gap:13px}.top nav a{font-size:14.5px}}
+@media (min-width:1101px) and (max-height:760px){.say,.invite{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hole canvas{transition:none}}
+@media print{
+  @page{margin:11mm 13mm}
+  body{font-size:8.8pt;line-height:1.32}
+  .top,.contact,.skip,.btn{display:none!important}
+  .resume{padding:0;max-width:none}
+  .resume h1{font-size:23pt}.resume header p{font-size:10.5pt}.resume .ways{font-size:8.8pt;margin-top:4pt}
+  .resume section{margin-top:8pt;padding-top:6pt;gap:0 14pt;grid-template-columns:74pt 1fr;border-top-width:1pt}
+  .resume h2{font-size:10.5pt}.job h3{font-size:10pt}.job{break-inside:avoid}.job+.job{margin-top:6pt}
+  .job ul{margin-top:2pt}.job li+li{margin-top:1pt}
+  .resume dl div{padding:0;grid-template-columns:64pt 1fr}
+}
