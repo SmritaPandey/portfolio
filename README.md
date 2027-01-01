@@ -30,4 +30,4 @@ Fonts: Dela Gothic One and Zen Kaku Gothic New, both under the SIL Open Font Lic
 
 ## The old site
 
-The version from March 2026 is saved under the tag `old-site-march-2026`.
+The version from March 2026 is commit `70bde44`. To look at it again: `git checkout 70bde44`. In Vercel, the deployment from March 20, 2026 can be put back with Instant Rollback.
